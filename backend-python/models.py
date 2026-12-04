@@ -1,6 +1,8 @@
 # models.py — 对应 Node 版 backend/src/types.ts
 # 文件名不能叫 types.py：types 是 Python 标准库模块名，会循环导入。
-from typing import Literal
+from __future__ import annotations
+
+from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
@@ -29,4 +31,4 @@ class TriageResult(BaseModel):
     steps: list[str]
     summary: str
     truncated: bool
-    toolCalls: list[str] | None = None
+    toolCalls: Optional[list[str]] = None
