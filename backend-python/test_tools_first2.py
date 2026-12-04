@@ -1,4 +1,4 @@
-# tools.py 前两个工具验收：放在 tools.py 同目录，运行 python test_tools_first2.py
+# tools.py 前两个工具验收：放在 tools.py 同目录，运行 python3 test_tools_first2.py（或先激活 .venv 后用 python）
 # 9 条全 PASS 算 2026-12-04 学习块交付完成。期望值已用 Node 规则等价复刻验证（9/9）。
 from tools import classify_ticket, assign_owner
 

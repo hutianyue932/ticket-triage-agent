@@ -3,7 +3,7 @@
 # 今天先实现前两个：classify_ticket（分类+定级+指派）、assign_owner（只返回负责组）。
 # 后面再补 search_knowledge_base（接 kb.py 检索）和 generate_acceptance_checklist（验收清单）。
 # 规则顺序照 Node 版 triage.ts：支付 → 账号 → 上传 → 前端 → 产品 → 客服；问题类与 bug 信号的先后判断也在 triage.ts 里。
-# 验收：在本目录运行 python test_tools_first2.py，9 条全 PASS 算完成。
+# 验收：在本目录运行 python3 test_tools_first2.py（或先激活 .venv 后用 python），9 条全 PASS 算完成。
 from __future__ import annotations
 
 
