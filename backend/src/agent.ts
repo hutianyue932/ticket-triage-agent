@@ -1,3 +1,5 @@
+// agent.ts — Agent 主流程文件
+// 负责：调用 DeepSeek（Function Calling）让大模型自主选择工具、执行工具、组装最终分诊结果；没有 key 或调用失败时回退到 triage.ts 的 mock。
 import { loadEnv } from "./env";
 import { searchKnowledgeBase } from "./kb";
 import { tools } from "./tools";

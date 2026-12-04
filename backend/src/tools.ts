@@ -1,3 +1,5 @@
+// tools.ts — Agent 工具定义文件
+// 负责：定义四个工具（classifyTicket / searchKnowledgeBase / generateAcceptanceChecklist / assignOwner）的名字、描述、参数 schema 与本地实现，供大模型通过 Function Calling 调用。
 import { searchKnowledgeBase } from "./kb";
 import { triageMock } from "./triage";
 import type { Category, TriageResult } from "./types";

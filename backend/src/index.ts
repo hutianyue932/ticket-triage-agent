@@ -1,3 +1,5 @@
+// index.ts — Node 后端入口文件
+// 负责：启动 Express 服务、挂 CORS 与 JSON 解析、定义接口路由（GET /health 健康检查、POST /api/triage 工单分诊）。
 import cors from "cors";
 import express from "express";
 import { runAgent } from "./agent";

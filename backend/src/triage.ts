@@ -1,3 +1,5 @@
+// triage.ts — mock 分诊规则文件
+// 负责：不用大模型时的兜底分诊——按关键词规则给工单分类、定级、指派负责组，并生成验收清单与处理步骤；也是 Python 版 tools.py 要对照翻译的规则来源。
 import { searchKnowledgeBase } from "./kb";
 import type { Category, Priority, TriageResult } from "./types";
 

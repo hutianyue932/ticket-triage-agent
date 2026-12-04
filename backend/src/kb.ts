@@ -1,3 +1,5 @@
+// kb.ts — 知识库检索文件
+// 负责：读取 data/tickets.json 里的历史工单，用 TF-IDF + 余弦相似度做字面检索，返回最相关的几条作为 relatedDocs（还不是语义/向量检索，课程第 9 节再升级）。
 import { readFileSync } from "fs";
 import { join } from "path";
 import type { Category, RelatedDoc } from "./types";

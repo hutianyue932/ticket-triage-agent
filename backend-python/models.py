@@ -1,5 +1,7 @@
-# models.py — 对应 Node 版 backend/src/types.ts
-# 文件名不能叫 types.py：types 是 Python 标准库模块名，会循环导入。
+# models.py — 数据模型定义文件
+# 负责：定义接口的请求/返回数据结构（TriageRequest、TriageResult）和分类、优先级等类型，
+# 相当于前端的 TypeScript 类型定义，保证进出的数据长什么样有据可查。
+# 对应 Node 版 backend/src/types.ts。文件名不能叫 types.py：types 是 Python 标准库模块名，会循环导入。
 from __future__ import annotations
 
 from typing import Literal, Optional

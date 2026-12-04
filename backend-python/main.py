@@ -1,6 +1,7 @@
-# main.py — 对应 Node 版 backend/src/index.ts + triage.ts 的 mock 逻辑（Day 1 骨架）
-# 今天只求跑通：/health 通、/api/triage 返回 mock、空文本 400。
-# 明天把 mock 规则拆到 tools.py 的 classify_ticket / assign_owner。
+# main.py — Python 后端入口文件
+# 负责：创建 FastAPI 应用、挂 CORS、定义接口路由（GET /health 健康检查、POST /api/triage 工单分诊）。
+# 分诊的 mock 规则暂时也写在这里，下一步拆到 tools.py（classify_ticket / assign_owner）。
+# 对应 Node 版 backend/src/index.ts（入口与路由）+ triage.ts（mock 规则）。
 from __future__ import annotations
 
 from fastapi import FastAPI

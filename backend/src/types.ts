@@ -1,3 +1,5 @@
+// types.ts — 全局类型定义文件
+// 负责：定义整个后端共用的 TypeScript 类型（Category 分类、Priority 优先级、RelatedDoc、TriageResult 分诊结果结构），相当于数据结构的合同。
 export type Category = "bug" | "feature" | "question" | "other";
 export type Priority = "P0" | "P1" | "P2" | "P3";
 

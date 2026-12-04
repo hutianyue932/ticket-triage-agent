@@ -1,3 +1,5 @@
+// env.ts — 环境变量加载文件
+// 负责：启动时读取 backend/.env（比如 DeepSeek 的 API key）并写入 process.env，让其他文件能拿到配置；.env 不提交到 Git。
 import { existsSync, readFileSync } from "fs";
 import { join } from "path";
 
